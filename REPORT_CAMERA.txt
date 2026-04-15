@@ -1,0 +1,9 @@
+Report: CNN Feature Extraction AnalysisThis report analyzes the provided Colab notebook, which demonstrates feature extraction from the standard "camera" dataset using a VGG16 model pre-trained on ImageNet. The workflow involves preprocessing a grayscale image by resizing it to 224*224 and converting it to RGB to meet the model's architectural requirements.
+
+Key Insights from Layer Visualizations
+
+Input Layer: The original grayscale "camera" image is resized to $224 \times 224$ and converted to RGB. This serves as the raw data before feature extraction begins.
+Mid-Level Layer (block3_conv1): At this stage, the model focuses on local patterns rather than the whole object:
+Neuron 10 identifies fine details and text-like textures within the image.
+Neuron 15 acts as an edge and shape detector, isolating the structural outlines of the photographer and the tripod.
+Deep-Level Layer (block5_conv3): In the final convolutional stages, the features become highly abstract.The model acts as a Complex Part Specialist, moving away from simple lines to recognize sophisticated semantic parts of the scene. The resulting heatmap shows high activation in specific regions that define the subject's identity or complex components
