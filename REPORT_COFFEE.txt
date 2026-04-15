@@ -1,0 +1,20 @@
+
+
+Report: CNN Feature Extraction Analysis (Coffee Dataset)
+This report details the feature extraction process using the VGG16 model on the "coffee" image dataset. Similar to the previous analysis, the model demonstrates a hierarchical understanding of the image through progressive layers.
+
+Image Processing & Layer Findings
+
+Input Layer: The original image of a coffee cup is resized to 224×224 pixels and normalized for the VGG16 network.
+
+Mid-Level Layer (block3_conv1):
+Neuron 10: Functioning as a Text/Detail detector, it isolates the fine textures and granular details within the coffee beans or cup surface.
+Neuron 15: Acting as an Edge/Shape detector, it focuses on the primary outlines, such as the circular rim of the cup and the spoon.
+
+
+Deep-Level Layer (block5_conv3):
+At this stage, the model ignores simple lines for semantic meaning.
+The neuron acts as a Complex Part Specialist (cup), showing high activation for the specific abstract structures that identify the object as a coffee cup.
+
+Summary of Insights
+The VGG16 model successfully breaks down the "coffee" image from raw pixels into structural edges at the mid-layers, eventually identifying complex object-specific parts in the deepest layers.
